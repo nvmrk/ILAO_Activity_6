@@ -1,0 +1,4 @@
+.venv/
+survey_results_public.csv
+*.csv
+survey_results_public.csv
